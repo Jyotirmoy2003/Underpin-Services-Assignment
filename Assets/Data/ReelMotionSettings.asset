@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6210f6135be44a74fbaf3a45e96580ed, type: 3}
+  m_Name: ReelMotionSettings
+  m_EditorClassIdentifier: SlotGame::SlotGame.Data.ReelMotionSettings
+  WindUpDistance: 0.25
+  WindUpDuration: 0.14
+  AccelerationDuration: 0.3
+  TopSpeed: 24
+  SpinDuration: 0.7
+  StopInterval: 0.1
+  BrakingDistance: 5
+  SuspenseBrakingDistance: 17
+  OvershootDistance: 0.2
+  SettleDuration: 0.2
+  SpeedStretch: 0.3
+  TopSpeedAlpha: 0.75
