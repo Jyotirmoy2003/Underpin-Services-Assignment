@@ -1,0 +1,30 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.unityproj
+sysinfo.txt
+crashlytics-build.properties
+
+# Builds: only the WebGL build belongs to the submission
+/[Bb]uild/*
+!/[Bb]uild/WebGL/
+/[Bb]uilds/
+*.apk
+*.aab
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

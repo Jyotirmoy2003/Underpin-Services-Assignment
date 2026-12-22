@@ -1,0 +1,18 @@
+* text=auto
+
+# Unity YAML must keep its line endings to stay mergeable
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.mat text eol=lf
+
+*.png binary
+*.gif binary
+*.wav binary
+*.ttf binary
+*.wasm binary
+*.data binary
+*.unityweb binary
